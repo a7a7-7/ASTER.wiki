@@ -1,6 +1,6 @@
 # ASTER wiki
 
-**ASTER wiki contains many details of ASTER arguments.**
+**ASTER wiki contains many details of ASTER.**
 
 ### ASTER
 * **[0.Basics](https://github.com/a7a7-7/ASTER/wiki/0.Basics)**
